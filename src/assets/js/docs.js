@@ -8,19 +8,22 @@ function setTheme(mode, persist = true) {
   document.documentElement.dataset.docsTheme = mode;
   document.documentElement.dataset.bsTheme = resolved;
 
-  document.querySelectorAll("[data-theme-value]").forEach((button) => {
-    const active = button.dataset.themeValue === mode;
-    button.classList.toggle("active", active);
-    button.setAttribute("aria-pressed", active ? "true" : "false");
-  });
+  const label = mode[0].toUpperCase() + mode.slice(1);
+  const toggle = document.querySelector(".docs-theme-toggle");
+  if (toggle) {
+    toggle.querySelector(".docs-theme-label").textContent = label;
+    toggle.setAttribute("aria-label", `Current theme: ${label}. Change color theme.`);
+  }
 
   if (persist) {
     localStorage.setItem("velods-docs-theme", mode);
   }
 }
 
-document.querySelectorAll("[data-theme-value]").forEach((button) => {
-  button.addEventListener("click", () => setTheme(button.dataset.themeValue));
+document.querySelector(".docs-theme-toggle")?.addEventListener("click", () => {
+  const modes = ["system", "light", "dark"];
+  const current = document.documentElement.dataset.docsTheme || "system";
+  setTheme(modes[(modes.indexOf(current) + 1) % modes.length]);
 });
 
 colorScheme.addEventListener("change", () => {

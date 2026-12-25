@@ -79,24 +79,24 @@ a:hover {
   font-weight: 750;
 }
 
-.navbar-brand img {
-  width: auto;
+.docs-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--docs-ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.42rem;
+  font-weight: 900;
+  letter-spacing: -0.07em;
+  line-height: 1;
 }
 
-.docs-logo-dark {
-  display: none;
-}
-
-[data-bs-theme="dark"] .docs-logo-light {
-  display: none;
-}
-
-[data-bs-theme="dark"] .docs-logo-dark {
-  display: block;
+.docs-wordmark strong {
+  color: var(--docs-brand);
+  font-weight: inherit;
 }
 
 .docs-theme-toggle {
-  min-width: 5.25rem;
+  min-width: 6.25rem;
 }
 
 .docs-theme-icon {
@@ -393,21 +393,29 @@ a:hover {
   }
 
   .docs-brand-label,
-  .docs-open-app,
-  .docs-theme-label {
+  .docs-open-app {
     display: none;
   }
 
   .docs-theme-toggle {
-    min-width: auto;
+    min-width: 2.5rem;
+  }
+
+  .docs-theme-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
   }
 
   .docs-theme-icon {
     margin: 0;
   }
 
-  .navbar-brand img {
-    max-width: 120px;
+  .docs-wordmark {
+    font-size: 1.25rem;
   }
 }
 
