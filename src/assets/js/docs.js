@@ -8,11 +8,9 @@ function setTheme(mode, persist = true) {
   document.documentElement.dataset.docsTheme = mode;
   document.documentElement.dataset.bsTheme = resolved;
 
-  const label = mode[0].toUpperCase() + mode.slice(1);
-  const toggle = document.querySelector(".docs-theme-toggle");
-  if (toggle) {
-    toggle.querySelector(".docs-theme-label").textContent = label;
-    toggle.setAttribute("aria-label", `Current theme: ${label}. Change color theme.`);
+  const select = document.querySelector(".docs-theme-select");
+  if (select) {
+    select.value = mode;
   }
 
   if (persist) {
@@ -20,10 +18,8 @@ function setTheme(mode, persist = true) {
   }
 }
 
-document.querySelector(".docs-theme-toggle")?.addEventListener("click", () => {
-  const modes = ["system", "light", "dark"];
-  const current = document.documentElement.dataset.docsTheme || "system";
-  setTheme(modes[(modes.indexOf(current) + 1) % modes.length]);
+document.querySelector(".docs-theme-select")?.addEventListener("change", (event) => {
+  setTheme(event.target.value);
 });
 
 colorScheme.addEventListener("change", () => {

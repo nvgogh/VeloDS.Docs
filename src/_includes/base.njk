@@ -34,10 +34,15 @@
         <div class="d-flex align-items-center gap-2">
           <a class="btn btn-sm btn-outline-secondary d-none d-md-inline-flex docs-website-link" href="{{ site.websiteUrl }}">velods.com</a>
           <a class="btn btn-sm btn-primary docs-open-app" href="{{ site.productUrl }}">Open VeloDS</a>
-          <button class="btn btn-sm btn-outline-secondary docs-theme-toggle" type="button" aria-label="Change color theme">
+          <label class="docs-theme-control">
+            <span class="visually-hidden">Color theme</span>
             <span class="docs-theme-icon" aria-hidden="true">◐</span>
-            <span class="docs-theme-label">System</span>
-          </button>
+            <select class="form-select form-select-sm docs-theme-select" aria-label="Color theme">
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </label>
           <button class="btn btn-sm btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#docsNav" aria-controls="docsNav">Menu</button>
         </div>
       </div>
@@ -86,6 +91,6 @@
 
   <script src="{{ '/assets/vendor/bootstrap.bundle.min.js' | url }}"></script>
   <script src="{{ '/pagefind/pagefind-ui.js' | url }}"></script>
-  <script src="{{ '/assets/js/docs.js' | url }}?v=20261225b"></script>
+  <script src="{{ '/assets/js/docs.js' | url }}?v=20261225c"></script>
 </body>
 </html>

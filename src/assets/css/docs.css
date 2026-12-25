@@ -96,12 +96,22 @@ a:hover {
   font-weight: inherit;
 }
 
-.docs-theme-toggle {
-  min-width: 6.25rem;
+.docs-theme-control {
+  position: relative;
+  display: flex;
+  align-items: center;
 }
 
 .docs-theme-icon {
-  margin-right: 0.2rem;
+  position: absolute;
+  z-index: 1;
+  left: 0.65rem;
+  pointer-events: none;
+}
+
+.docs-theme-select {
+  min-width: 7.25rem;
+  padding-left: 1.9rem;
 }
 
 .btn-primary {
@@ -398,21 +408,9 @@ a:hover {
     display: none;
   }
 
-  .docs-theme-toggle {
-    min-width: 2.5rem;
-  }
-
-  .docs-theme-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-  }
-
-  .docs-theme-icon {
-    margin: 0;
+  .docs-theme-select {
+    min-width: 5.75rem;
+    padding-left: 1.7rem;
   }
 
   .docs-wordmark {
