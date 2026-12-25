@@ -1,0 +1,35 @@
+if (window.PagefindUI) {
+  document.querySelectorAll(".docs-search").forEach((element) => {
+    new PagefindUI({
+      element,
+      showSubResults: true,
+      resetStyles: false,
+      placeholder: "Search the manual"
+    });
+  });
+}
+
+const toc = document.querySelector("#page-toc");
+const headings = [...document.querySelectorAll(".docs-main h2, .docs-main h3")];
+
+if (toc && headings.length) {
+  headings.forEach((heading) => {
+    if (!heading.id) {
+      heading.id = heading.textContent
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+    }
+
+    const link = document.createElement("a");
+    link.href = `#${heading.id}`;
+    link.textContent = heading.textContent;
+    if (heading.tagName === "H3") {
+      link.className = "ms-2";
+    }
+    toc.append(link);
+  });
+} else if (toc) {
+  toc.closest(".docs-on-this-page")?.remove();
+}

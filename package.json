@@ -1,0 +1,17 @@
+{
+  "name": "velods-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public user documentation for VeloDS",
+  "scripts": {
+    "build": "eleventy && pagefind --site _site",
+    "dev": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "pagefind": "^1.4.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

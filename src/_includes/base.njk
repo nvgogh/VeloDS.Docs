@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ description or site.description }}">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ title }}{% if title != site.title %} · {{ site.title }}{% endif %}</title>
+  <link rel="icon" href="{{ '/assets/images/velods-icon.png' | url }}">
+  <link rel="stylesheet" href="{{ '/assets/vendor/bootstrap.min.css' | url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/docs.css' | url }}">
+  <link rel="stylesheet" href="{{ '/pagefind/pagefind-ui.css' | url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="docs-header border-bottom">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container-fluid docs-container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="{{ '/' | url }}">
+          <img src="{{ '/assets/images/velods-logo.svg' | url }}" alt="VeloDS" height="32">
+          <span>Documentation</span>
+        </a>
+        <div class="d-flex align-items-center gap-2">
+          <a class="btn btn-sm btn-outline-secondary d-none d-md-inline-flex docs-website-link" href="{{ site.websiteUrl }}">velods.com</a>
+          <a class="btn btn-sm btn-primary" href="{{ site.productUrl }}">Open VeloDS</a>
+          <button class="btn btn-sm btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#docsNav" aria-controls="docsNav">Menu</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container-fluid docs-container">
+    <div class="docs-shell">
+      <aside class="docs-sidebar d-none d-lg-block">
+        {% include "sidebar.njk" %}
+      </aside>
+
+      <main id="main-content" class="docs-main" data-pagefind-body>
+        {% if eyebrow %}<p class="docs-eyebrow">{{ eyebrow }}</p>{% endif %}
+        <h1>{{ title }}</h1>
+        {% if intro %}<p class="docs-lead">{{ intro }}</p>{% endif %}
+        {% if updated %}<p class="docs-updated">Current manual · Last reviewed {{ updated }}</p>{% endif %}
+        {{ content | safe }}
+      </main>
+
+      <aside class="docs-on-this-page d-none d-xl-block" aria-label="On this page">
+        <div class="docs-toc">
+          <h2>On this page</h2>
+          <div id="page-toc"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="docsNav" aria-labelledby="docsNavLabel">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="docsNavLabel">VeloDS documentation</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      {% include "sidebar.njk" %}
+    </div>
+  </div>
+
+  <footer class="docs-footer border-top">
+    <div class="container-fluid docs-container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>VeloDS documentation · Current version</span>
+      <a href="{{ site.websiteUrl }}">Questions or enquiries? Visit velods.com.</a>
+    </div>
+  </footer>
+
+  <script src="{{ '/assets/vendor/bootstrap.bundle.min.js' | url }}"></script>
+  <script src="{{ '/pagefind/pagefind-ui.js' | url }}"></script>
+  <script src="{{ '/assets/js/docs.js' | url }}"></script>
+</body>
+</html>

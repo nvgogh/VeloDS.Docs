@@ -1,0 +1,22 @@
+<nav class="docs-side-nav" aria-label="Documentation navigation">
+  <div class="docs-search"></div>
+  <a class="docs-side-home{% if page.url == '/' %} active{% endif %}" href="{{ '/' | url }}">Start here</a>
+
+  {% set groups = [
+    "Getting started",
+    "Roles",
+    "Manual",
+    "Reference"
+  ] %}
+
+  {% for group in groups %}
+    <div class="docs-nav-group">
+      <h2>{{ group }}</h2>
+      {% for item in collections.nav %}
+        {% if item.data.group == group %}
+          <a href="{{ item.url | url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.data.nav }}</a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  {% endfor %}
+</nav>
