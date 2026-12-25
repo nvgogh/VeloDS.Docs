@@ -21,7 +21,7 @@ npm run build
 
 Pushes to `main` build and deploy the `_site` directory through GitHub Actions.
 
-The planned public URL is `https://docs.velods.com`. Until DNS is configured, GitHub Pages publishes the project site at `https://nvgogh.github.io/VeloDS.Docs/`.
+The public URL is `https://docs.velods.com`.
 
 ## Content conventions
 
@@ -33,4 +33,4 @@ The planned public URL is `https://docs.velods.com`. Until DNS is configured, Gi
 
 ## Custom domain
 
-The repository includes `CNAME` for `docs.velods.com`. DNS is managed outside this repository. Configure a CNAME record for `docs` pointing to `nvgogh.github.io`, then verify `velods.com` under the GitHub account settings before enabling HTTPS enforcement in Pages.
+The repository includes `CNAME` for `docs.velods.com`. DNS is managed outside this repository. `docs` points to `nvgogh.github.io`; GitHub Pages serves the verified custom domain at the site root.
