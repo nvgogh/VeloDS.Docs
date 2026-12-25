@@ -1,3 +1,36 @@
+const colorScheme = matchMedia("(prefers-color-scheme: dark)");
+
+function setTheme(mode, persist = true) {
+  const resolved = mode === "system"
+    ? (colorScheme.matches ? "dark" : "light")
+    : mode;
+
+  document.documentElement.dataset.docsTheme = mode;
+  document.documentElement.dataset.bsTheme = resolved;
+
+  document.querySelectorAll("[data-theme-value]").forEach((button) => {
+    const active = button.dataset.themeValue === mode;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", active ? "true" : "false");
+  });
+
+  if (persist) {
+    localStorage.setItem("velods-docs-theme", mode);
+  }
+}
+
+document.querySelectorAll("[data-theme-value]").forEach((button) => {
+  button.addEventListener("click", () => setTheme(button.dataset.themeValue));
+});
+
+colorScheme.addEventListener("change", () => {
+  if (document.documentElement.dataset.docsTheme === "system") {
+    setTheme("system", false);
+  }
+});
+
+setTheme(document.documentElement.dataset.docsTheme || "system", false);
+
 if (window.PagefindUI) {
   document.querySelectorAll(".docs-search").forEach((element) => {
     new PagefindUI({
