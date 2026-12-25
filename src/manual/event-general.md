@@ -55,7 +55,7 @@ For example, if the organizer accepts between four and six riders, enter **4** a
   <figcaption class="figure-caption">The organizer allows between four and six riders in this example.</figcaption>
 </figure>
 
-Choose **Selection** in the event navigation to add the actual riders, reserves, staff and resources. Setting the enrolment numbers does not select anyone.
+Choose **Selection** in the event navigation to add the actual riders, reserves, staff and resources. Setting the enrolment numbers does not select anyone. See the [Selection guide]({{ '/manual/event-selection/' | url }}) for details.
 
 ## Add notes for the whole event
 

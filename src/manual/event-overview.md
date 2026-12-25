@@ -52,7 +52,7 @@ Confirmation is separate from releasing information to riders. For example, a ra
 
 The **Team overview** shows the selected riders, reserves, staff by role and resources assigned to the event. An empty section means there is nothing listed there yet.
 
-To make changes, open **Selection** in the event navigation. There you can manage the line-up, reserves, staff and resources. A rider can be selected for the line-up or as a reserve, but not both.
+To make changes, open **Selection** in the event navigation. There you can manage the line-up, reserves, staff and resources. A rider can be selected for the line-up or as a reserve, but not both. See the [Selection guide]({{ '/manual/event-selection/' | url }}) for details.
 
 For example, the fictional River Valley Race has six selected riders, one reserve and staff including a sports director and mechanic. The overview makes it easy to check that the right people are in place before sharing the event.
 
