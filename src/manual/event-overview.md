@@ -76,7 +76,7 @@ When you are ready to share the selection and event details with riders:
 3. Choose **Save**.
 4. Return to **Overview** and use **View as rider** to check what riders can see.
 
-You can confirm the team's participation separately using **Confirmed** on the General page. The **Final version sent to organizer** switch is an internal marker; it is not the release switch.
+You can confirm the team's participation separately using **Confirmed** on the General page. The **Final version sent to organizer** switch is an internal marker; it is not the release switch. See the [General page guide]({{ '/manual/event-general/' | url }}) for more detail.
 
 ## Preview or download the details
 

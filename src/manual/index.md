@@ -21,7 +21,7 @@ Start with [Calendar]({{ '/manual/calendar/' | url }}), then use the event’s c
 5. [Files]({{ '/manual/files/' | url }})
 6. [Notifications]({{ '/manual/notifications/' | url }})
 
-Sports directors can additionally access General, Selection, and Planning sections.
+Sports directors and administrators can additionally access the [General page]({{ '/manual/event-general/' | url }}), Selection, and Planning sections.
 
 ## Team workflow
 
