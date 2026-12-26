@@ -8,11 +8,6 @@ updated: 25 December 2026
 
 VeloDS gives riders and team staff one place to understand what is happening, where everyone needs to be, and which event information has been released. This manual currently covers the [web app]({{ '/manual/' | url }}); mobile app guides are not available yet.
 
-<div class="docs-callout">
-  <strong>For prospective users</strong>
-  <p>This public manual shows how VeloDS works without exposing a real team, rider, or event. Every example is fictional and uses original content.</p>
-</div>
-
 <div class="docs-card-grid">
   <div class="docs-card">
     <h2>Start as a rider</h2>
