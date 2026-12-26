@@ -12,7 +12,7 @@ permalink: /manual/actions/
 
 Use **Actions** for reminders and practical instructions associated with an event. An action can have a date and time, a website and comments.
 
-For the fictional River Valley Race, the team uses an action to remind someone to bring a training bike as a spare.
+In this example, the team uses an action to remind someone to bring a training bike as a spare.
 
 <figure class="figure w-100">
   <img src="/assets/images/event-actions-example.png" class="figure-img img-fluid rounded border" alt="The Bring training bike action expanded to show its reminder">

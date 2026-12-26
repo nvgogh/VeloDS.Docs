@@ -17,7 +17,7 @@ The **Files** page has two kinds of documents: a generated event PDF and files u
 1. Open **Calendar** and select an event.
 2. Choose **Files** in the event navigation. On a smaller screen, open **Event menu**.
 
-The **Documents** list contains the uploaded files. In the River Valley Race example, it contains a PDF named **TG-Valley.pdf**.
+The **Documents** list contains the uploaded files. In this example, it contains a PDF named **TG-Valley.pdf**.
 
 <figure class="figure w-100">
   <img src="/assets/images/event-files-library.png" class="figure-img img-fluid rounded border" alt="The example event document library and Add files panel">
@@ -39,7 +39,7 @@ To create an event PDF from the current event information, choose **Download PDF
 
 The current limit is **102.4 MB per file**. VeloDS reports files that are too large. **Clear** clears the current selection.
 
-Use names that make sense to the team, such as `River-Valley-roadbook.pdf` or `Team-briefing.pdf`. Upload only documents the team is permitted to share; do not upload passwords, identity documents or medical information.
+Use names that make sense to the team, such as `Race-roadbook.pdf` or `Team-briefing.pdf`. Upload only documents the team is permitted to share; do not upload passwords, identity documents or medical information.
 
 ## Remove or replace a file
 

@@ -20,7 +20,7 @@ Sports directors and administrators can add and manage stays. Riders can review 
 2. Choose **Accommodation** in the event navigation. On a smaller screen, open **Event menu**.
 3. Select a stay's card to expand or collapse it.
 
-The expanded card shows its location, website and map action when available, followed by any room notes, comments and schedule. In the River Valley Race example, the stay schedule includes a team gathering, breakfast, a pre-race meal and departure.
+The expanded card shows its location, website and map action when available, followed by any room notes, comments and schedule. In this example, the stay schedule includes a team gathering, breakfast, a pre-race meal and departure.
 
 <figure class="figure w-100">
   <img src="/assets/images/event-accommodation-schedule.png" class="figure-img img-fluid rounded border" alt="The example accommodation schedule with a team gathering, breakfast, pre-race meal and departure">

@@ -22,10 +22,10 @@ Sports directors and administrators can manage these details. Riders can review 
 
 The card shows a date and time when available, as well as counts for schedule moments, locations, feed points and assignments. The expanded summary brings the course, schedule, locations and team operations together.
 
-The fictional **River Valley Race** has a stage with six scheduled moments. Its schedule includes registration, a team meeting, the start and the expected finish.
+This example stage has six scheduled moments, including registration, a team meeting, the start and the expected finish.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-race-course-schedule.png" class="figure-img img-fluid rounded border" alt="The River Valley Race time schedule, from registration to expected race finish">
+  <img src="/assets/images/event-race-course-schedule.png" class="figure-img img-fluid rounded border" alt="A race time schedule, from registration to expected race finish">
   <figcaption class="figure-caption">The time schedule in the example stage summary.</figcaption>
 </figure>
 
