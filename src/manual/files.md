@@ -2,36 +2,47 @@
 layout: base.njk
 title: Files
 eyebrow: Manual
-intro: Share roadbooks, maps, briefings, and generated event PDFs.
+intro: Download an event PDF and share documents such as roadbooks and briefings.
 nav: Files
 group: Manual
 order: 110
-updated: 25 December 2026
+updated: 26 December 2026
 permalink: /manual/files/
 ---
 
-## Rider view
+The **Files** page has two kinds of documents: a generated event PDF and files uploaded for the event. Sports directors and administrators can upload and remove files. Riders can download the event PDF and shared files after the event has been released to riders.
 
-Riders can:
+## Open Files
 
-- Download a current generated event PDF
-- Open or download documents released with the event
+1. Open **Calendar** and select an event.
+2. Choose **Files** in the event navigation. On a smaller screen, open **Event menu**.
 
-Upload and delete controls are hidden.
+The **Documents** list contains the uploaded files. In the River Valley Race example, it contains a PDF named **TG-Valley.pdf**.
 
-## Sports director view
+<figure class="figure w-100">
+  <img src="/assets/images/event-files-library.png" class="figure-img img-fluid rounded border" alt="The example event document library and Add files panel">
+  <figcaption class="figure-caption">The document library and upload panel in the management view.</figcaption>
+</figure>
 
-Sports directors can upload multiple files and remove files from the event library. Choose descriptive names that remain meaningful outside the upload folder.
+## Download a document
 
-Examples:
+Find the file under **Documents** and choose the download icon beside its name. The number beside **Documents** shows how many uploaded files are listed.
 
-- `Raven-Valley-roadbook-v3.pdf`
-- `Hotel-arrival-map.pdf`
-- `Team-briefing-12-June.pdf`
+To create an event PDF from the current event information, choose **Download PDF** in **Generated event PDF**. Wait while VeloDS prepares the file. The generated PDF is separate from the uploaded documents list; download a new copy after relevant event details change.
 
-## File rules
+## Upload files
 
-- Upload only content the team is permitted to share.
-- Do not upload passwords, tokens, identity documents, or medical information.
-- Prefer PDF for official briefings and roadbooks.
-- Recheck whether linked/external documents have changed after upload.
+1. In **Add files**, choose **Choose files**, or drop files into the marked area.
+2. Check the selected file names. You can select multiple files and remove a selected file with its **×** before uploading.
+3. Choose **Upload** and wait for it to finish.
+4. Check that the files appear under **Documents**. If VeloDS reports that an upload failed, check the result and retry the failed file.
+
+The current limit is **102.4 MB per file**. VeloDS reports files that are too large. **Clear** clears the current selection.
+
+Use names that make sense to the team, such as `River-Valley-roadbook.pdf` or `Team-briefing.pdf`. Upload only documents the team is permitted to share; do not upload passwords, identity documents or medical information.
+
+## Remove or replace a file
+
+Choose the delete icon beside an uploaded file and confirm the deletion. To replace a document, upload the new version and check it in the list, then remove the outdated file when appropriate. Download a file to check it if you are unsure which version is shared.
+
+The generated event PDF is not an uploaded file, so it is created with **Download PDF** rather than removed from the document list.
