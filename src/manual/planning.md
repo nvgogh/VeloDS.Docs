@@ -21,11 +21,11 @@ permalink: /manual/planning/
 The timeline groups moments by day and orders them by time. Each entry identifies its source, such as **Race information**, **Accommodation**, **Action** or **Travel plan**. Notes appear with the relevant entry when available.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-planning-timeline.png" class="figure-img img-fluid rounded border" alt="Part of a race planning timeline showing an action, breakfast and race registration">
+  <img src="/assets/images/event-planning-timeline.png" class="figure-img img-fluid rounded border" alt="Part of an event planning timeline">
   <figcaption class="figure-caption">Part of the example race-day timeline, combining an action, a stay and race information.</figcaption>
 </figure>
 
-In this example, breakfast and race registration appear together even though they were entered in different places. This makes it easier to spot a tight connection or conflicting plans.
+Seeing moments from different sources together makes it easier to spot a tight connection or conflicting plans.
 
 ## Check a day
 

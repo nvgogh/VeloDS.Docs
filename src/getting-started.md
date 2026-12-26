@@ -42,4 +42,4 @@ When an event is not released, VeloDS shows an explicit **Not released** state i
 
 ## Example information used in this manual
 
-This documentation uses a fictional team named **Aster Cycling Club** and fictional events. These are training examples only. They are not connected to real riders, teams, companies, addresses, or race organizers.
+The screenshots use fictional team and event information. They are not connected to real riders, teams, companies, addresses, or race organizers.

@@ -15,7 +15,7 @@ The **Selection** page brings together the people and resources joining an event
 
 Selection is designed for sports directors and administrators to manage the event's team.
 
-Use it to build and check your team for an event. In the example below, the race has six selected riders, one spare rider and four staff members.
+Use it to build and check your team for an event.
 
 ## Open Selection
 
@@ -35,7 +35,7 @@ The number on each card shows how many are currently selected in that group. An 
 The **Selected riders** card is your line-up. **Spare riders** lists riders held in reserve. A rider can be in one of these groups, but not both.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-selection-riders.png" class="figure-img img-fluid rounded border" alt="The example race with six selected riders and one spare rider">
+  <img src="/assets/images/event-selection-riders.png" class="figure-img img-fluid rounded border" alt="Selected and spare rider cards">
   <figcaption class="figure-caption">The line-up and reserve for the example race.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ To add riders to the line-up:
 
 To add a reserve, follow the same steps using **Add** on the **Spare riders** card. Choose **Cancel** if you don't want to apply your choices.
 
-In the screenshot, there is no **Add** button on either rider card because there are no unselected riders available in this example. The button appears when there is someone available to add.
+The **Add** button appears when there is someone available to add.
 
 ### Change a rider from selected to spare
 
@@ -95,11 +95,9 @@ Use **Resources** for the vehicles and other team resources needed for the event
 3. Choose **Select** to add them, or **Cancel** to leave the selection unchanged.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-selection-picker.png" class="figure-img img-fluid rounded border" alt="The resource picker with Team bus 1 checked and one item selected">
+  <img src="/assets/images/event-selection-picker.png" class="figure-img img-fluid rounded border" alt="The resource picker with a resource checked">
   <figcaption class="figure-caption">Choosing a resource for the event.</figcaption>
 </figure>
-
-Here, **Team bus 1** has been checked in the picker. It is not added until **Select (1)** is chosen. In this example the dialog was cancelled after the screenshot.
 
 To remove a selected resource, choose the **×** beside it. If the resource you need isn't available, check that it has been added to the team's resources and isn't already selected for the event.
 

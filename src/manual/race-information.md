@@ -23,10 +23,8 @@ Sports directors and administrators can manage these details. Riders can review 
 
 The card shows a date and time when available, as well as counts for schedule moments, locations, feed points and assignments. The expanded summary brings the course, schedule, locations and team operations together.
 
-This example stage has six scheduled moments, including registration, a team meeting, the start and the expected finish.
-
 <figure class="figure w-100">
-  <img src="/assets/images/event-race-course-schedule.png" class="figure-img img-fluid rounded border" alt="A race time schedule, from registration to expected race finish">
+  <img src="/assets/images/event-race-course-schedule.png" class="figure-img img-fluid rounded border" alt="A race time schedule in an expanded summary">
   <figcaption class="figure-caption">The time schedule in the example stage summary.</figcaption>
 </figure>
 
@@ -35,7 +33,7 @@ In the rider view, choose **View details** on a race card for the full race deta
 ## Add a race or stage
 
 1. On **Race information**, choose **New race**.
-2. Enter a **Race / stage name**. For a one-day event, use the race name; for a stage race, use a name such as **Stage 1**.
+2. Enter a **Race / stage name**. For a one-day event, use the race name; for a stage race, identify the stage.
 3. Under **Race & timing**, enter the course information you have, such as distance, neutralisation, elevation, feeding and sprint details.
 4. Add the important times under **Time Schedule**.
 5. Use **Locations & feed points** and **Team operations** to complete the remaining details.

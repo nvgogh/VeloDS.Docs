@@ -40,7 +40,7 @@ To create an event PDF from the current event information, choose **Download PDF
 
 The current limit is **102.4 MB per file**. VeloDS reports files that are too large. **Clear** clears the current selection.
 
-Use names that make sense to the team, such as `Race-roadbook.pdf` or `Team-briefing.pdf`. Upload only documents the team is permitted to share; do not upload passwords, identity documents or medical information.
+Use names that make sense to the team. Upload only documents the team is permitted to share; do not upload passwords, identity documents or medical information.
 
 ## Remove or replace a file
 

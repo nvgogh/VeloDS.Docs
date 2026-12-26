@@ -36,8 +36,8 @@ Under **Event basics**, enter the information that helps your team recognise the
 - **Name:** Give the event a clear name.
 - **Country:** Enter the country where it takes place. You can choose from the suggestions or type a value.
 - **Type:** Choose the kind of event from your team's list.
-- **Category:** Choose a category if one applies, for example **UCI 1.1**.
-- **Start date – End date:** Enter the event dates. For a one-day event, use the same day for both. In this example, the race takes place on **18 April 2027**.
+- **Category:** Choose a category if one applies.
+- **Start date – End date:** Enter the event dates. For a one-day event, use the same day for both.
 - **Website:** Add the event's website if you have one. It then appears as a link on the event overview.
 
 The name, type and start date are required. If VeloDS reports a problem when you save, correct the information and try again.
@@ -49,11 +49,11 @@ The **Event rules** describe the number of participants the organizer allows you
 - **Minimum enrolment:** The smallest number the organizer allows.
 - **Maximum enrolment:** The largest number the organizer allows.
 
-For example, if the organizer accepts between four and six riders, enter **4** and **6**. If exactly six must be entered, set both values to **6**. Check the organizer's rules before entering these numbers.
+Enter the limits set by the organizer. If the event requires an exact number of riders, use that number for both fields.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-general-rules.png" class="figure-img img-fluid rounded border" alt="Event rules showing a minimum of four and a maximum of six">
-  <figcaption class="figure-caption">The organizer allows between four and six riders in this example.</figcaption>
+  <img src="/assets/images/event-general-rules.png" class="figure-img img-fluid rounded border" alt="The minimum and maximum enrolment fields">
+  <figcaption class="figure-caption">The event rules fields.</figcaption>
 </figure>
 
 Choose **Selection** in the event navigation to add the actual riders, reserves, staff and resources. Setting the enrolment numbers does not select anyone. See the [Selection guide]({{ '/manual/event-selection/' | url }}) for details.
@@ -82,8 +82,6 @@ Changing a switch on the form is not enough: choose **Save** to keep the change.
   <img src="/assets/images/event-general-status-references.png" class="figure-img img-fluid rounded border" alt="Status switches and the References section for an example event">
   <figcaption class="figure-caption">Status and references for the fictional event.</figcaption>
 </figure>
-
-In this example, participation is confirmed and the details are released to riders. The final version has not yet been marked as sent to the organizer.
 
 ## Link an external race
 

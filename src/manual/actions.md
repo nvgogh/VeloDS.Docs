@@ -13,10 +13,8 @@ permalink: /manual/actions/
 
 Use **Actions** for reminders and practical instructions associated with an event. An action can have a date and time, a website and comments.
 
-In this example, the team uses an action to remind someone to bring a training bike as a spare.
-
 <figure class="figure w-100">
-  <img src="/assets/images/event-actions-example.png" class="figure-img img-fluid rounded border" alt="The Bring training bike action expanded to show its reminder">
+  <img src="/assets/images/event-actions-example.png" class="figure-img img-fluid rounded border" alt="An expanded action showing its reminder">
   <figcaption class="figure-caption">An expanded action in the example event.</figcaption>
 </figure>
 
@@ -33,7 +31,7 @@ Actions are listed by date. This is a place to share instructions; the page does
 ## Add an action
 
 1. Choose **New action**.
-2. Enter a clear name, such as **Bring training bike**.
+2. Enter a clear name.
 3. Set the date and, if needed, a time. Choose the date before entering a time.
 4. Add a website and comments if they help explain what the team should do.
 5. Choose **Save**, then expand the action to check it.

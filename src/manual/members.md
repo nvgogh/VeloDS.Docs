@@ -19,7 +19,7 @@ Sports directors and administrators use **Members** to maintain the team roster,
 3. Select the member's card to open the profile.
 
 <figure class="figure w-100">
-  <img src="/assets/images/member-profile-header.png" class="figure-img img-fluid rounded border" alt="The header of the Demo Renner member profile">
+  <img src="/assets/images/member-profile-header.png" class="figure-img img-fluid rounded border" alt="A member profile header">
   <figcaption class="figure-caption">The profile header for the example member.</figcaption>
 </figure>
 
@@ -37,7 +37,7 @@ The new-member form asks for basic contact details and roles; address, emergency
 
 ## Edit a profile
 
-1. Find the person and open their profile. For example, open Demo Renner.
+1. Find the person and open their profile.
 2. Choose **Edit**.
 3. Update the sections that need attention:
    - **Profile**: first name, last name and email.

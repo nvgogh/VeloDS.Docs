@@ -14,7 +14,7 @@ Use **Race preference** to tell the team which races you would like to ride or c
 
 ## Set a preference
 
-1. Open **Race preference**. Riders see their own preferences. Sports directors and administrators can choose a person in **Members**; for example, Demo Renner.
+1. Open **Race preference**. Riders see their own preferences. Sports directors and administrators can choose a person in **Members**.
 2. Find the event and choose **Yes**, **Maybe** or **No**.
 3. Add a short comment if the team needs more context.
 4. Choose **Save**, then confirm the save.

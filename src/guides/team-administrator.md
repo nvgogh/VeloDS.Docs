@@ -33,13 +33,7 @@ Race preferences are rider-facing choices that help sports directors understand 
 
 ## Resources
 
-Create meaningful resources with recognizable names, such as:
-
-- Team vehicle 1
-- Service course wheel
-- Team tent
-
-Avoid vague names that make assignments ambiguous.
+Give resources clear, recognizable names so that assignments are not ambiguous.
 
 ## Settings
 
