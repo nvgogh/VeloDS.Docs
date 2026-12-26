@@ -2,21 +2,43 @@
   <div class="docs-search"></div>
   <a class="docs-side-home{% if page.url == '/' %} active{% endif %}" href="{{ '/' | url }}">Start here</a>
 
-  {% set groups = [
-    "Getting started",
-    "Roles",
-    "Manual",
-    "Reference"
-  ] %}
+  <div class="docs-nav-group">
+    <h2>Web app</h2>
+    {% for item in collections.nav %}
+      {% if item.data.group == "Getting started" %}
+        <a href="{{ item.url | url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.data.nav }}</a>
+      {% endif %}
+    {% endfor %}
 
-  {% for group in groups %}
-    <div class="docs-nav-group">
-      <h2>{{ group }}</h2>
-      {% for item in collections.nav %}
-        {% if item.data.group == group %}
-          <a href="{{ item.url | url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.data.nav }}</a>
+    <h3>Role guides</h3>
+    {% for item in collections.nav %}
+      {% if item.data.group == "Roles" %}
+        <a href="{{ item.url | url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.data.nav }}</a>
+      {% endif %}
+    {% endfor %}
+
+    <h3>Manual</h3>
+    {% for item in collections.nav %}
+      {% if item.data.group == "Manual" and not item.data.navSection %}
+        <a href="{{ item.url | url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.data.nav }}</a>
+        {% if item.url == "/manual/calendar/" %}
+          <details class="docs-nav-events" open>
+            <summary>Events</summary>
+            <ul>
+              {% for eventItem in collections.nav %}
+                {% if eventItem.data.navSection == "Events" %}
+                  <li><a href="{{ eventItem.url | url }}"{% if page.url == eventItem.url %} class="active" aria-current="page"{% endif %}>{{ eventItem.data.nav }}</a></li>
+                {% endif %}
+              {% endfor %}
+            </ul>
+          </details>
         {% endif %}
-      {% endfor %}
-    </div>
-  {% endfor %}
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <div class="docs-nav-group">
+    <h2>Mobile app</h2>
+    <p class="docs-nav-note">Guides are not available yet.</p>
+  </div>
 </nav>

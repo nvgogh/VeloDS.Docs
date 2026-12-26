@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Choose the riders, reserves, staff and resources joining an event.
 nav: Event Selection
 group: Manual
+navSection: Events
 order: 77
 updated: 25 December 2026
 permalink: /manual/event-selection/

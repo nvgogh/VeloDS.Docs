@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Set up an event, manage its status and decide when to share it with riders.
 nav: Event General page
 group: Manual
+navSection: Events
 order: 75
 updated: 25 December 2026
 permalink: /manual/event-general/

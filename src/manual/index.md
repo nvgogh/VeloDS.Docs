@@ -1,8 +1,8 @@
 ---
 layout: base.njk
-title: VeloDS manual
+title: Web app manual
 eyebrow: Manual
-intro: Practical instructions for the major VeloDS workflows.
+intro: Practical instructions for using the VeloDS web app.
 nav: Manual overview
 group: Manual
 order: 50
@@ -10,18 +10,19 @@ updated: 26 December 2026
 permalink: /manual/
 ---
 
-## Event workflow
+## Events
 
-Start with [Calendar]({{ '/manual/calendar/' | url }}), then use the event’s child navigation:
+Start with [Calendar]({{ '/manual/calendar/' | url }}), then open an event:
 
-1. [Event overview]({{ '/manual/event-overview/' | url }})
-2. [Race Information]({{ '/manual/race-information/' | url }})
-3. [Accommodation]({{ '/manual/accommodation/' | url }})
-4. [Actions]({{ '/manual/actions/' | url }})
-5. [Files]({{ '/manual/files/' | url }})
-6. [Notifications]({{ '/manual/notifications/' | url }})
+- [Overview]({{ '/manual/event-overview/' | url }})
+- [General]({{ '/manual/event-general/' | url }}) and [Selection]({{ '/manual/event-selection/' | url }}) for sports directors and administrators
+- [Race Information]({{ '/manual/race-information/' | url }})
+- [Accommodation]({{ '/manual/accommodation/' | url }})
+- [Actions]({{ '/manual/actions/' | url }})
+- [Files]({{ '/manual/files/' | url }})
+- [Planning]({{ '/manual/planning/' | url }}) for sports directors and administrators
 
-Sports directors and administrators can additionally access the [General page]({{ '/manual/event-general/' | url }}), [Selection]({{ '/manual/event-selection/' | url }}), and [Planning]({{ '/manual/planning/' | url }}) sections.
+Use [Notifications]({{ '/manual/notifications/' | url }}) for event and team conversations.
 
 ## Team workflow
 

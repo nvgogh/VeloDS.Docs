@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Share event reminders, links and practical instructions with the team.
 nav: Actions
 group: Manual
+navSection: Events
 order: 100
 updated: 26 December 2026
 permalink: /manual/actions/

@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Download an event PDF and share documents such as roadbooks and briefings.
 nav: Files
 group: Manual
+navSection: Events
 order: 110
 updated: 26 December 2026
 permalink: /manual/files/

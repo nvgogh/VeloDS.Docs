@@ -28,7 +28,7 @@ On **General**, update the team name, description or category, then choose **Sav
 
 ## VeloViewer connection
 
-On **Connections**, VeloDS shows whether VeloViewer is connected. Choose **Edit** to enter or update the connection ID and token, then choose **Ok**. **Delete** removes the connection after confirmation.
+On **Connections**, VeloDS shows whether VeloViewer is connected. Choose **Edit** to enter or update the VeloViewer team ID and API token, then choose **Ok**. Ask VeloViewer for these details if needed. **Delete** removes the connection after confirmation.
 
 Treat the token as a credential. Never put it in screenshots, public documentation or messages. Confirm the connection details with the person responsible before changing or removing them.
 
@@ -37,10 +37,10 @@ Treat the token as a credential. Never put it in screenshots, public documentati
 On **Roles**, the list shows the available team roles and their order. These are role definitions, not the roles assigned to a particular member.
 
 1. Choose **New Role** to add a role, or use the edit icon next to an existing role.
-2. Enter the name. Where available, set its order and whether it is excluded from the spreadsheet.
+2. Enter the name. Where available, set its order from 0 to 9 and whether it is excluded from the spreadsheet.
 3. Choose **Ok** and check the role in the list.
 
-The order and spreadsheet settings are available for staff roles; some built-in roles have controls that cannot be changed. To remove an available role, use its delete icon and confirm. Review how a role is used before changing or deleting it. Assign roles to individuals from their [member profile]({{ '/manual/members/' | url }}#change-a-member-s-roles).
+New roles are staff roles. The order and spreadsheet settings are available for staff roles; some built-in roles have controls that cannot be changed. To remove an available role, use its delete icon and confirm. Review how a role is used before changing or deleting it. Assign roles to individuals from their [member profile]({{ '/manual/members/' | url }}#change-a-member-s-roles).
 
 ## Team files
 

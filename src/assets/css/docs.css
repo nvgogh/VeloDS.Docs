@@ -252,6 +252,40 @@ a:hover {
   text-transform: uppercase;
 }
 
+.docs-nav-group h3 {
+  margin: 1.1rem 0 0.35rem 0.65rem;
+  color: var(--docs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.docs-nav-events summary {
+  padding: 0.42rem 0.65rem;
+  color: var(--docs-text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.docs-nav-events summary:hover,
+.docs-nav-events summary:focus-visible {
+  color: var(--docs-ink);
+  background: var(--docs-surface-soft);
+  border-radius: 0.5rem;
+}
+
+.docs-nav-events ul {
+  margin: 0 0 0.3rem 1.1rem;
+  padding: 0 0 0 0.5rem;
+  border-left: 1px solid var(--docs-border);
+  list-style: none;
+}
+
+.docs-nav-note {
+  margin: 0 0.65rem;
+  color: var(--docs-muted);
+  font-size: 0.82rem;
+}
+
 .docs-search {
   margin-bottom: 1rem;
 }

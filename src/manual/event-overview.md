@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Start here to get your bearings, check the event's status and find what you need.
 nav: Event overview
 group: Manual
+navSection: Events
 order: 70
 updated: 25 December 2026
 permalink: /manual/event-overview/

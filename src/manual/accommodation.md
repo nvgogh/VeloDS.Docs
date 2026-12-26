@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Keep each stay's address, room notes and schedule together.
 nav: Accommodation
 group: Manual
+navSection: Events
 order: 90
 updated: 26 December 2026
 permalink: /manual/accommodation/

@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Check race, accommodation, action and travel moments together in one timeline.
 nav: Event Planning
 group: Manual
+navSection: Events
 order: 115
 updated: 26 December 2026
 permalink: /manual/planning/

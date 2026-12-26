@@ -6,7 +6,7 @@ permalink: /
 updated: 25 December 2026
 ---
 
-VeloDS gives riders and team staff one place to understand what is happening, where everyone needs to be, and which event information has been released.
+VeloDS gives riders and team staff one place to understand what is happening, where everyone needs to be, and which event information has been released. This manual currently covers the [web app]({{ '/manual/' | url }}); mobile app guides are not available yet.
 
 <div class="docs-callout">
   <strong>For prospective users</strong>
@@ -52,4 +52,4 @@ The result is one shared operational view rather than separate documents, messag
 
 ## Need a quick answer?
 
-Start with [Frequently asked questions]({{ '/reference/faq/' | url }}) or [Troubleshooting]({{ '/reference/troubleshooting/' | url }}). For product or account enquiries, visit [velods.com]({{ site.websiteUrl }}).
+Visit the [VeloDS support centre](https://www.velods.com/support-center/) for more help, or contact VeloDS through [velods.com]({{ site.websiteUrl }}).

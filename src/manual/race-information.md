@@ -5,6 +5,7 @@ eyebrow: Manual
 intro: Set up and check the course, schedule, locations and team operations for each race or stage.
 nav: Race Information
 group: Manual
+navSection: Events
 order: 80
 updated: 26 December 2026
 permalink: /manual/race-information/

@@ -2,7 +2,7 @@
 layout: base.njk
 title: Getting started
 eyebrow: Getting started
-intro: Sign in, orient yourself, and find the information relevant to your role.
+intro: Sign in to the VeloDS web app and find the information relevant to your role.
 nav: Getting started
 group: Getting started
 order: 10
