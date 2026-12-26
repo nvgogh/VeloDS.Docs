@@ -6,7 +6,7 @@ intro: Practical instructions for the major VeloDS workflows.
 nav: Manual overview
 group: Manual
 order: 50
-updated: 25 December 2026
+updated: 26 December 2026
 permalink: /manual/
 ---
 
@@ -32,6 +32,13 @@ Outside an individual event, use:
 - [Spreadsheet]({{ '/manual/spreadsheet/' | url }})
 - [Travel Plans]({{ '/manual/travel-plans/' | url }})
 - [Settings]({{ '/manual/settings/' | url }})
+
+## Administration
+
+- [Resources]({{ '/manual/resources/' | url }})
+- [Types]({{ '/manual/types/' | url }})
+- [Categories]({{ '/manual/categories/' | url }})
+- [Import UCI races]({{ '/manual/import/' | url }})
 
 ## Manual conventions
 

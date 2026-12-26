@@ -2,20 +2,29 @@
 layout: base.njk
 title: Spreadsheet
 eyebrow: Manual
-intro: Review team planning information in a tabular view when a compact cross-event overview is useful.
+intro: Plan selections across events in a single editable view.
 nav: Spreadsheet
 group: Manual
 order: 150
-updated: 25 December 2026
+updated: 26 December 2026
 permalink: /manual/spreadsheet/
 ---
 
-## Use the spreadsheet view
+**Spreadsheet** is a planning view for sports directors and administrators. It brings events and assignments together so you can compare line-ups and make changes across the calendar.
 
-The spreadsheet is designed for scanning and comparing planning values across the selected data set. It complements the calendar rather than replacing the event detail views.
+## Find the work you need
 
-Use filters to reduce the table to the events or members relevant to the current decision. Check the source event before making a final operational change.
+Use **Find an event** to search by event name, country, type or category. Turn on **Show History** to include past events. Use the people and resource group buttons to show or hide columns. **Preferences & remarks** adds rider preferences as planning context.
 
-## Export responsibility
+Choose an event to focus on it. On a smaller screen, select an event to open its assignment controls. **Focus** provides a more compact working view; choose **Exit focus** to return.
 
-If you copy or export information, continue to treat it as team data. Do not publish real rider, staff, or event data in public examples.
+## Change assignments
+
+1. Find the event and the person or resource to assign.
+2. For a rider, choose **Selected**, **Spare** or **Not selected**. Staff, sports director and resource assignments use on/off controls.
+3. Review the line-up and any other changes, including confirmation and release controls.
+4. Choose **Save** and confirm. Wait for the update before leaving.
+
+Preferences are not selections. Review the event's [Selection]({{ '/manual/event-selection/' | url }}) and details when you need more context.
+
+**Reload** retrieves the saved data. If changes are pending, confirm only if you intend to discard them. **Download** exports the report; handle it as sensitive team data and avoid publishing it or screenshots of the spreadsheet.

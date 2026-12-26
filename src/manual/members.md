@@ -2,26 +2,31 @@
 layout: base.njk
 title: Members
 eyebrow: Manual
-intro: Maintain the team roster, inspect member profiles, and assign the right team roles.
+intro: Find team members and maintain their profiles and roles.
 nav: Members
 group: Manual
 order: 130
-updated: 25 December 2026
+updated: 26 December 2026
 permalink: /manual/members/
 ---
 
-## Browse the roster
+Sports directors and administrators use **Members** to maintain the team roster. Member profiles can contain sensitive personal information, so share access and exported information carefully.
 
-Use search and filters to find members. The member card or list opens a profile with the information available to your role.
+## Find a member
 
-## Edit a profile
+1. Open **Members** and enter a first or last name in **Filter**.
+2. Use the role buttons to narrow the list. If someone is missing, clear the search and check the selected roles.
+3. Select the member's card to open the profile.
 
-Administrators can update profile fields and team membership details. Member profile changes are separate from event selection; editing a person does not automatically add them to an event.
+<figure class="figure w-100">
+  <img src="/assets/images/member-profile-header.png" class="figure-img img-fluid rounded border" alt="The header of the Demo Renner member profile">
+  <figcaption class="figure-caption">The profile header for the example member.</figcaption>
+</figure>
 
-## Roles
+The profile groups contact, personal, emergency, medical and racing information, and shows any available member files. Select **Edit** to update the profile, or **Roles** to change team roles. Save changes and check the result. Updating a profile does not add the person to an event; use [Selection]({{ '/manual/event-selection/' | url }}) for that.
 
-Roles control both responsibility and access. Assign only the roles a member needs. Review role changes after onboarding, offboarding, or a change in team responsibilities.
+## Add or remove a member
 
-## Privacy
+Choose **New member**, enter the person's details and appropriate roles, then choose **Save**. Review the option to send an invitation before saving. To remove someone, use the delete icon on their card and confirm. Check the person and the consequences with your team before removing them.
 
-This manual and the public repository use fictional examples only. Real member data belongs in VeloDS, not in documentation screenshots or issue reports.
+Members can also maintain their own profile through the account menu. Do not put real member details in public documentation, screenshots or issue reports.
