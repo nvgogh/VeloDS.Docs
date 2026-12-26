@@ -14,7 +14,7 @@ The **Selection** page brings together the people and resources joining an event
 
 Selection is designed for sports directors and administrators to manage the event's team.
 
-Use it to build and check your team for an event. In the example below, the fictional **River Valley Race** has six selected riders, one spare rider and four staff members.
+Use it to build and check your team for an event. In the example below, the race has six selected riders, one spare rider and four staff members.
 
 ## Open Selection
 
@@ -34,8 +34,8 @@ The number on each card shows how many are currently selected in that group. An 
 The **Selected riders** card is your line-up. **Spare riders** lists riders held in reserve. A rider can be in one of these groups, but not both.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-selection-riders.png" class="figure-img img-fluid rounded border" alt="The fictional River Valley Race with six selected riders and one spare rider">
-  <figcaption class="figure-caption">The line-up and reserve for the fictional River Valley Race.</figcaption>
+  <img src="/assets/images/event-selection-riders.png" class="figure-img img-fluid rounded border" alt="The example race with six selected riders and one spare rider">
+  <figcaption class="figure-caption">The line-up and reserve for the example race.</figcaption>
 </figure>
 
 To add riders to the line-up:
@@ -73,7 +73,7 @@ If someone's response is unclear or needs following up, check with them before m
 The **Staff** section has a card for each role configured for the team, such as sports director, mechanic or soigneur. The roles available to your team may be different.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-selection-staff.png" class="figure-img img-fluid rounded border" alt="Staff role cards for the fictional River Valley Race">
+  <img src="/assets/images/event-selection-staff.png" class="figure-img img-fluid rounded border" alt="Staff role cards for the example race">
   <figcaption class="figure-caption">The staff roles for the example event.</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ Wait for VeloDS to finish saving and check the result on the card. If an error a
 
 ## Check the selection before sharing
 
-For River Valley Race, a useful final check is:
+Before sharing, a useful final check is:
 
 1. Count the riders in **Selected riders** and compare the line-up with the organizer's event rules.
 2. Check the reserve separately and make sure each rider is in the intended group.

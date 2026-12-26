@@ -21,8 +21,8 @@ An event brings together the information your team needs for a race or another a
 Start by checking the event name and date at the top. The overview also shows the country, type and category when these have been entered. Notes provide context that applies to the event as a whole.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-overview-management.png" class="figure-img img-fluid rounded border" alt="The River Valley Race overview showing event details, selected riders and staff">
-  <figcaption class="figure-caption">A sports director's overview of the fictional River Valley Race.</figcaption>
+  <img src="/assets/images/event-overview-management.png" class="figure-img img-fluid rounded border" alt="An event overview showing event details, selected riders and staff">
+  <figcaption class="figure-caption">A sports director's overview of an example event.</figcaption>
 </figure>
 
 ## Find the details you need
@@ -54,14 +54,14 @@ The **Team overview** shows the selected riders, reserves, staff by role and res
 
 To make changes, open **Selection** in the event navigation. There you can manage the line-up, reserves, staff and resources. A rider can be selected for the line-up or as a reserve, but not both. See the [Selection guide]({{ '/manual/event-selection/' | url }}) for details.
 
-For example, the fictional River Valley Race has six selected riders, one reserve and staff including a sports director and mechanic. The overview makes it easy to check that the right people are in place before sharing the event.
+In this example, the race has six selected riders, one reserve and staff including a sports director and mechanic. The overview makes it easy to check that the right people are in place before sharing the event.
 
 ### Check what riders can see
 
 Turn on **View as rider** to inspect the rider-facing view. If the event has not been released, the overview displays **Not released** and explains that the line-up and event documents are not yet available.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-overview-rider.png" class="figure-img img-fluid rounded border" alt="The River Valley Race overview with View as rider switched on">
+  <img src="/assets/images/event-overview-rider.png" class="figure-img img-fluid rounded border" alt="An event overview with View as rider switched on">
   <figcaption class="figure-caption">The same event in rider preview, after its details have been released.</figcaption>
 </figure>
 

@@ -28,15 +28,15 @@ To start a new event, choose **New event** on the Calendar. Fill in the General 
 Under **Event basics**, enter the information that helps your team recognise the event:
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-general-basics.png" class="figure-img img-fluid rounded border" alt="Event basics for the fictional River Valley Race">
-  <figcaption class="figure-caption">Event basics for the fictional River Valley Race.</figcaption>
+  <img src="/assets/images/event-general-basics.png" class="figure-img img-fluid rounded border" alt="Event basics for an example race">
+  <figcaption class="figure-caption">Event basics for an example race.</figcaption>
 </figure>
 
-- **Name:** Give the event a clear name, such as **River Valley Race**.
+- **Name:** Give the event a clear name.
 - **Country:** Enter the country where it takes place. You can choose from the suggestions or type a value.
 - **Type:** Choose the kind of event from your team's list.
 - **Category:** Choose a category if one applies, for example **UCI 1.1**.
-- **Start date – End date:** Enter the event dates. For a one-day event, use the same day for both. River Valley Race, for example, takes place on **18 April 2027**.
+- **Start date – End date:** Enter the event dates. For a one-day event, use the same day for both. In this example, the race takes place on **18 April 2027**.
 - **Website:** Add the event's website if you have one. It then appears as a link on the event overview.
 
 The name, type and start date are required. If VeloDS reports a problem when you save, correct the information and try again.
@@ -73,12 +73,12 @@ The switches under **Status** answer different questions. Turning on one does no
 | **Release to riders** | Turn this on when the selection and event details are ready to share with riders. Save the change, then use **View as rider** on the overview to check the rider-facing view. |
 | **Final version sent to organizer** | Turn this on as an internal marker after the final version has been sent to the organizer. It is not the switch for releasing information to riders. |
 
-For example, the organizer may confirm River Valley Race while you are still arranging the line-up. You can mark the event **Confirmed** and leave **Release to riders** off until the details are ready. Later, mark the final version as sent only after you have sent it to the organizer.
+For example, the organizer may confirm the race while you are still arranging the line-up. You can mark the event **Confirmed** and leave **Release to riders** off until the details are ready. Later, mark the final version as sent only after you have sent it to the organizer.
 
 Changing a switch on the form is not enough: choose **Save** to keep the change.
 
 <figure class="figure w-100">
-  <img src="/assets/images/event-general-status-references.png" class="figure-img img-fluid rounded border" alt="Status switches and the References section for River Valley Race">
+  <img src="/assets/images/event-general-status-references.png" class="figure-img img-fluid rounded border" alt="Status switches and the References section for an example event">
   <figcaption class="figure-caption">Status and references for the fictional event.</figcaption>
 </figure>
 
@@ -124,7 +124,7 @@ If you try to move to another page with unsaved edits, VeloDS asks what to do:
 
 If saving fails or validation needs attention, resolve the problem before leaving.
 
-## A practical order for River Valley Race
+## A practical order for an event
 
 1. Create the event with its name, type and date. Add the country and category when known.
 2. Enter the organizer's minimum and maximum enrolment and save.
