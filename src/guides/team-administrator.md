@@ -6,7 +6,7 @@ intro: Maintain the members, roles, resources, preferences, and settings that sp
 nav: Team administrator guide
 group: Roles
 order: 40
-updated: 25 December 2026
+updated: 28 December 2026
 permalink: /guides/team-administrator/
 ---
 
@@ -38,6 +38,8 @@ Give resources clear, recognizable names so that assignments are not ambiguous.
 ## Settings
 
 Review team settings before broad onboarding. Confirm feature entitlements and integrations, then test the relevant workflow with a representative non-administrator account.
+
+Keep the team's **Team logo** current from **Edit Team** → **General** if branded event PDFs are used. Follow the [team logo and PDF workflow]({{ '/manual/team-logo/' | url }}) for accepted formats, image limits and the VeloDS fallback.
 
 ## Security and privacy
 

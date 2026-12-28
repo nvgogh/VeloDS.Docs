@@ -7,7 +7,7 @@ nav: Files
 group: Manual
 navSection: Events
 order: 110
-updated: 26 December 2026
+updated: 28 December 2026
 permalink: /manual/files/
 ---
 
@@ -30,6 +30,8 @@ The **Documents** list contains the uploaded files.
 Find the file under **Documents** and choose the download icon beside its name. The number beside **Documents** shows how many uploaded files are listed.
 
 To create an event PDF from the current event information, choose **Download PDF** in **Generated event PDF**. Wait while VeloDS prepares the file. The generated PDF is separate from the uploaded documents list; download a new copy after relevant event details change.
+
+The PDF shows the event summary, selection, schedule and other available event information. It uses the team's logo when one is set and the VeloDS logo otherwise; only the logo retains its own colors in the otherwise neutral grayscale document. See [Team logo and PDFs]({{ '/manual/team-logo/' | url }}) for branding and image requirements.
 
 ## Upload files
 
