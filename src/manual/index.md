@@ -6,7 +6,7 @@ intro: Practical instructions for using the VeloDS web app.
 nav: Manual overview
 group: Manual
 order: 50
-updated: 26 December 2026
+updated: 28 December 2026
 permalink: /manual/
 ---
 
@@ -33,6 +33,7 @@ Outside an individual event, use:
 - [Spreadsheet]({{ '/manual/spreadsheet/' | url }})
 - [Travel Plans]({{ '/manual/travel-plans/' | url }})
 - [Settings]({{ '/manual/settings/' | url }})
+- [Team logo and PDFs]({{ '/manual/team-logo/' | url }})
 
 ## Administration
 

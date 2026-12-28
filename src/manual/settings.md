@@ -26,6 +26,12 @@ Administrators can open the account menu and choose **Edit Team**. The page has 
 
 On **General**, update the team name, description or category, then choose **Save**. The category is also used as an initial filter when searching the UCI calendar. If you leave with unsaved changes, review the warning before continuing.
 
+## Team logo
+
+On **General**, the **Team logo** section lets administrators add, replace or remove the logo used in generated event PDFs. The editor accepts PNG, JPEG or WebP images up to 2 MiB and 2000 × 1000 pixels. Uploading or deleting a logo is immediate and separate from **Save**.
+
+See [Team logo and PDFs]({{ '/manual/team-logo/' | url }}) for the complete workflow, the recommended 2:1 image ratio and the VeloDS fallback.
+
 ## VeloViewer connection
 
 On **Connections**, VeloDS shows whether VeloViewer is connected. Choose **Edit** to enter or update the VeloViewer team ID and API token, then choose **Ok**. Ask VeloViewer for these details if needed. **Delete** removes the connection after confirmation.
