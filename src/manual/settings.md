@@ -6,7 +6,7 @@ intro: Find your profile, team setup and localization information.
 nav: Settings
 group: Manual
 order: 170
-updated: 26 December 2026
+updated: 28 December 2026
 permalink: /manual/settings/
 ---
 
@@ -40,7 +40,19 @@ On **Roles**, the list shows the available team roles and their order. These are
 2. Enter the name. Where available, set its order from 0 to 9 and whether it is excluded from the spreadsheet.
 3. Choose **Ok** and check the role in the list.
 
-New roles are staff roles. The order and spreadsheet settings are available for staff roles; some built-in roles have controls that cannot be changed. To remove an available role, use its delete icon and confirm. Review how a role is used before changing or deleting it. Assign roles to individuals from their [member profile]({{ '/manual/members/' | url }}#change-a-member-s-roles).
+New roles are staff roles. The order and spreadsheet settings are available for staff roles; some built-in roles have controls that cannot be changed. Assign roles to individuals from their [member profile]({{ '/manual/members/' | url }}#change-a-member-s-roles).
+
+### Archive a staff role
+
+When staff role archiving is available:
+
+1. On **Roles**, choose the archive action next to the staff role.
+2. Under **Replacement staff role (if needed)**, choose another available active staff role from the same team if members are assigned to the role. They are transferred to the replacement, so each member retains at least one role. No replacement is required for an unused role.
+3. Choose **Archive** to confirm, or cancel to leave the role unchanged.
+
+The dialog does not check in advance whether members are assigned. If a replacement is required but none is selected, archiving can be rejected with an error; choose a replacement and try again. The last active staff role cannot be archived. Create another staff role first if needed.
+
+After successful archiving, the role no longer appears in active role choices. Existing calendar references and historical role names are preserved.
 
 ## Team files
 
