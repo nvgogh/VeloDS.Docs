@@ -32,7 +32,7 @@ The logo must be:
 - No larger than **2 MiB**.
 - No more than **2000 × 1000 pixels** wide and high.
 
-A landscape image with a **2:1 aspect ratio**, such as 2000 × 1000 pixels, gives the best result. VeloDS fits the image inside the display area without stretching or cropping it. Images with other proportions may need extra space around them.
+A landscape image with a **2:1 aspect ratio**, such as 2000 × 1000 pixels, gives the best result.
 
 ## Remove the logo
 
@@ -50,6 +50,6 @@ To generate a new copy:
 2. Open **Files** in the event navigation. On a smaller screen, open **Event menu** and choose **Files**.
 3. Under **Generated event PDF**, choose **Download PDF** and wait while VeloDS prepares it.
 
-The redesigned PDF output uses clear A4 formatting for text and tables. Planning days start on separate pages, short sections and rows stay together where possible, and table headings repeat when a table continues onto another page. Long descriptions wrap within the available width, so they remain readable without pushing content beyond the page.
+The PDF shows the event summary, selected riders and staff, resources, planning, race information, locations and accommodation details that are available for the event. The document is neutral grayscale; only the team logo or VeloDS fallback logo retains its own colors.
 
 Generate the PDF again after relevant event information or team branding changes.
